@@ -1,0 +1,4 @@
+{
+  "lenguaje": "JavaScript",
+  "codigo": "function isPalindrome(str) {\n  if (typeof str !== 'string') return false;\n  const clean = str.toLowerCase().replace(/[^a-z0-9]/g, '');\n  return clean === clean.split('').reverse().join('');\n}\n\nmodule.exports = { isPalindrome };"
+}

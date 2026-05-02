@@ -1,0 +1,4 @@
+{
+  "lenguaje": "Java",
+  "codigo": "public class Calculator {\n    public int divide(int a, int b) {\n        if (b == 0) {\n            throw new ArithmeticException(\"Division by zero\");\n        }\n        return a / b;\n    }\n}"
+}
